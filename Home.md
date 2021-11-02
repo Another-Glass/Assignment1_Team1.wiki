@@ -68,7 +68,7 @@
 
 <br>
 
-## 게시글 댓글
+## 댓글
 
 **[게시글 댓글 조회](https://github.com/Another-Glass/Assignment1_Team1/wiki/3-1.-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%8C%93%EA%B8%80-%EC%A1%B0%ED%9A%8C)**
 
